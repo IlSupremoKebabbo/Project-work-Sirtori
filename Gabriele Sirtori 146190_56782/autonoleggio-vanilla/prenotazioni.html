@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le mie prenotazioni — AutoNoleggio</title>
+  <meta name="description" content="Elenco delle prenotazioni di noleggio effettuate." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">AutoNoleggio</a>
+      <div class="nav-links">
+        <a href="prezzi.html">Prezzi</a>
+        <a href="../Applicativo/prenotazione.html" class="btn btn-primary">Nuova prenotazione</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="row-between">
+      <div>
+        <h1>Le mie prenotazioni</h1>
+        <p class="muted">Elenco delle richieste di noleggio confermate.</p>
+      </div>
+      <button id="btn-svuota" class="btn btn-secondary" hidden>Svuota elenco</button>
+    </div>
+
+    <section id="contenitore-elenco"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="anno"></span> AutoNoleggio</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

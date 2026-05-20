@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prenotazione noleggio — AutoNoleggio</title>
+  <meta name="description" content="Compila il modulo per prenotare il tuo veicolo a noleggio." />
+  <link rel="stylesheet" href="../autonoleggio-vanilla/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="../autonoleggio-vanilla/index.html" class="brand">AutoNoleggio</a>
+      <div class="nav-links">
+        <a href="../autonoleggio-vanilla/prezzi.html">Prezzi</a>
+        <a href="../autonoleggio-vanilla/prenotazioni.html">Le mie prenotazioni</a>
+        <a href="../autonoleggio-vanilla/index.html">← Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container form-page">
+    <h1>Prenota il tuo veicolo</h1>
+    <p class="muted">Compila tutti i campi per richiedere il noleggio.</p>
+
+    <form id="form-prenotazione" class="card form" novalidate>
+      <div class="field">
+        <label for="nome">Nome cliente</label>
+        <input type="text" id="nome" name="nome" placeholder="Mario Rossi" />
+      </div>
+
+      <div class="field">
+        <label for="eta">Età</label>
+        <input type="number" id="eta" name="eta" min="0" placeholder="25" />
+      </div>
+
+      <div class="field">
+        <label for="giorni">Numero di giorni</label>
+        <input type="number" id="giorni" name="giorni" min="0" placeholder="3" />
+      </div>
+
+      <div class="field">
+        <label for="veicolo">Tipo di veicolo</label>
+        <select id="veicolo" name="veicolo"></select>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Conferma prenotazione</button>
+
+      <div id="messaggio" class="alert" hidden></div>
+      <button type="button" id="btn-pdf" class="btn btn-secondary" hidden>Scarica ricevuta PDF</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="anno"></span> AutoNoleggio</div>
+  </footer>
+
+  <!-- Nessun type="module": da file:/// molti bloccano i moduli ES e lo script non gira → select vuota. -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="dist/prenotazione.js"></script>
+</body>
+</html>

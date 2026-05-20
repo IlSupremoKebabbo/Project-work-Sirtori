@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prezzi e tariffe — AutoNoleggio</title>
+  <meta name="description" content="Tariffe trasparenti per ogni veicolo a noleggio. Sconti per noleggi più lunghi." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">AutoNoleggio</a>
+      <div class="nav-links">
+        <a href="prenotazioni.html">Le mie prenotazioni</a>
+        <a href="../Applicativo/prenotazione.html" class="btn btn-primary">Prenota</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Prezzi e tariffe</h1>
+    <p class="muted">Tariffe giornaliere trasparenti. Più lungo è il noleggio, maggiore è lo sconto applicato automaticamente.</p>
+
+    <section class="features" id="grid-tariffe"></section>
+
+    <section>
+      <h2>Riepilogo costi per durata</h2>
+      <p class="muted">Stima del totale (sconto incluso) in base al numero di giorni di noleggio.</p>
+      <div class="table-wrapper">
+        <table id="tabella-prezzi">
+          <thead>
+            <tr>
+              <th>Veicolo</th>
+              <th class="right">1 giorno</th>
+              <th class="right">3 giorni</th>
+              <th class="right">7 giorni</th>
+              <th class="right">14 giorni</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <ul class="muted small">
+        <li>• 1–2 giorni: nessuno sconto</li>
+        <li>• 3–6 giorni: sconto del 5%</li>
+        <li>• 7–13 giorni: sconto del 10%</li>
+        <li>• 14 giorni o più: sconto del 15%</li>
+      </ul>
+    </section>
+
+    <div class="center">
+      <a href="../Applicativo/prenotazione.html" class="btn btn-primary btn-lg">Prenota ora</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="anno"></span> AutoNoleggio</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "autonoleggio-applicativo",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "~5.7.3"
+  }
+}
